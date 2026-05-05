@@ -1,6 +1,6 @@
-# au-grant-finder
+# AU Grant Finder
 
-Finds currently open Australian government grants and funding programs for small business operators — ranked by fit and application effort.
+**An agent skill that finds currently open Australian government grants and funding programs for small business operators** — ranked by eligibility fit and application effort. No paid databases, no consultants. Just a structured search of federal and state portals with a ranked result and a clear next step.
 
 ## What It Does
 
