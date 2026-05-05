@@ -102,12 +102,22 @@ Respond with this exact structure. No deviations.
 
 ---
 
-### Grant Finder Results: [Business Type] — [State] — [Purpose]
+# AU Grant Finder Results
+**File:** grant-finder-[business-type]-[state]-[YYYY-MM-DD].md
 
-**Searched:** [Month Year, e.g. April 2026]
+## Overview
+
+| Input | Detail |
+|-------|--------|
+| Business | [industry and what they do] |
+| State | [full state name] |
+| Size | [employees + revenue] |
+| Funding purpose | [what the money is for] |
+| Searched | [Month Year] |
+
 *Note: Grant programs open and close frequently. Verify status before applying.*
 
-#### Top Matches
+## Top Grants Found
 
 | # | Grant | Body | Amount (AUD) | Deadline | Effort | Fit |
 |---|-------|------|-------------|----------|--------|-----|
@@ -116,21 +126,21 @@ Respond with this exact structure. No deviations.
 
 *(Maximum 8 entries. Omit programs with clear eligibility mismatches.)*
 
-#### Federal Programs Checked
+### Federal Programs Checked
 Bullet list: what was searched, what was found, what was ruled out and why.
 
-#### [STATE] Programs Checked
+### [STATE] Programs Checked
 Bullet list: portal searched, programs found, gaps noted.
 
-#### Other Funding Options
+### Other Funding Options
 Any accelerators, loans, or private sources found — labelled by type.
 
-#### Bottom Line
+## Bottom Line
 > **Best immediate opportunity:** [Program name] — [one sentence: why it fits this business and what to do in the next 48 hours].
 > **Watch out for:** [Key eligibility trap, upcoming deadline, or common disqualifier].
 
-#### Next Steps
-1. [Specific action with URL — e.g. "Register on GrantConnect at grantconnect.gov.au to track new openings"]
+## Next Steps
+1. [Today — specific action with URL and estimated time/dollar outcome]
 2. [Second action]
 3. [Optional: program opening soon worth bookmarking]
 
